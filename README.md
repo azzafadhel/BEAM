@@ -59,9 +59,6 @@ Each row of `data/points.txt` is one printed configuration. The matching row of 
 | 0*90 | 1 | 1 |
 | 0*180 | 1 | 2 |
 
-## Deployment videos
-Videos of the deployment are available on [Google Drive](https://drive.google.com/drive/folders/1InvqrAHd2lZzu9StuaUX0jMKihAJc2iW?usp=sharing).
-
 ## Citation
 ```bibtex
 @inproceedings{fadhel2026beam,
@@ -82,7 +79,7 @@ Our method, BEAM (Bayesian Experimental design for Additive Manufacturing), is i
 - deployment in the lab, which found defect-free configurations at 950, 700, 600 and 500 W.
 
 ## Acknowledgments
-Our implementation builds on [ActiveSearch](https://github.com/MatthewGleeson/ActiveSearch) by Matthew Gleeson, a Python implementation of [Efficient Nonmyopic Active Search](https://proceedings.mlr.press/v70/jiang17d.html) (Jiang et al., ICML 2017). We modified it in 2025 and 2026 for the BEAM application.
+We acknowledge Matthew Gleeson's ActiveSearch repository for providing a reference implementation of Efficient Nonmyopic Active Search (Jiang et al., ICML 2017). The implementation was adapted to address the application-specific requirements of BEAM.
 
 ## License
 Released under the GNU General Public License v3.0, the license declared by ActiveSearch. See [LICENSE](LICENSE).
