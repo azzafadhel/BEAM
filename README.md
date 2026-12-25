@@ -73,8 +73,16 @@ Videos of the deployment are available on [Google Drive](https://drive.google.co
 }
 ```
 
+## Our contributions
+Our method, BEAM (Bayesian Experimental design for Additive Manufacturing), is inspired by active search and applies it to discovering feasible process parameters for metal alloys. This work provides:
+
+- a formulation of 3D printing parameter discovery as an adaptive experimental design problem;
+- batch selection of configurations for lab validation, and ranking of new candidate configurations;
+- experimental data for GRCop-42 printed by Directed Energy Deposition;
+- deployment in the lab, which found defect-free configurations at 950, 700, 600 and 500 W.
+
 ## Acknowledgments
-The code in `BEAM/` is a modified version of [ActiveSearch](https://github.com/MatthewGleeson/ActiveSearch) by Matthew Gleeson, a Python implementation of [Efficient Nonmyopic Active Search](https://proceedings.mlr.press/v70/jiang17d.html) (Jiang et al., ICML 2017). It was adapted in 2025 and 2026 to load the 3D printing data, select batches of configurations, and rank new candidates.
+Our implementation builds on [ActiveSearch](https://github.com/MatthewGleeson/ActiveSearch) by Matthew Gleeson, a Python implementation of [Efficient Nonmyopic Active Search](https://proceedings.mlr.press/v70/jiang17d.html) (Jiang et al., ICML 2017). We modified it in 2025 and 2026 for the BEAM application.
 
 ## License
 Released under the GNU General Public License v3.0, the license declared by ActiveSearch. See [LICENSE](LICENSE).
